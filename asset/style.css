@@ -40,6 +40,10 @@ ul {
     font-size: clamp(1.25rem, 3vw, 2rem);
 }
 
+.hder ul li:nth-child(2) {
+    margin-left: 12px;
+}
+
 .login{
     color: black;
 }
@@ -196,6 +200,10 @@ footer {
     .hder ul li:nth-child(2) {
         justify-content: center;
         width: 100%;
+    }
+
+    .hder ul li:nth-child(2) {
+        margin-left: 0;
     }
 
     li a {
