@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="else.css">
+</head>
+<body>
+    <header>
+    <div class="hder">
+      <ul>
+        <li><img src="./asset/logob.jpeg" height="70px" width="70px" style="border-radius: 50px;"></li>
+        <li><h1 class="logo">BLOOD FOR LIFE</h1></li>
+        <li><a class="active" href="home.html">Home</a></li>
+        <li><a class="active" href="Donor.html">Donor</a></li>
+        <li><a class="active" href="Request.html">Request</a></li>
+        <li><a class="active" href="About.html">About</a></li>
+         <li><a class="active" href="login.html">login</a></li>
+
+      </ul>
+    </div>
+  </header>
+  <main>
+    <div class="card">
+      <h1>Blood Request Form</h1>
+      <form>
+        <label for="patient">Patient Name</label>
+        <input type="text" id="patient" name="patient" placeholder="Enter patient full name" required>
+
+        <label for="bloodtype">Required Blood Type</label>
+        <select id="bloodtype" name="bloodtype" required>
+          <option value="">Select required blood type</option>
+          <option>O+</option>
+          <option>O-</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+        </select>
+
+        <label for="units">Units Needed</label>
+        <input type="text" id="units" name="units" placeholder="e.g. 2 units" required>
+
+        <label for="hospital">Hospital / Location</label>
+        <input type="text" id="hospital" name="hospital" placeholder="Enter hospital or location" required>
+
+        <label for="phone">Contact Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="+250 7XX XXX XXX" required>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Urgency, compatibility, instructions"></textarea>
+
+        <button type="submit">Submit Request</button>
+      </form>
+    </div>
+  </main>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 Blood for Life. All rights reserved.</p>
+
+</body>
+</html>

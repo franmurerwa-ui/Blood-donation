@@ -12,7 +12,7 @@ A simple blood donation website that connects donors with people requesting bloo
 
 ## Run locally
 
-Open `home.html` in a web browser. The PHP pages require a PHP-enabled web server.
+Open `index.html` in a web browser, or deploy the project directory to a static web host. The PHP pages require a PHP-enabled web server.
 
 ## Project files
 
